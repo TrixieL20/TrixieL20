@@ -15,7 +15,7 @@ I focus on **Backend development with Java and Spring**, while building hands-on
 Computer Engineering · B.S. 2025
 
 💻 **Microsoft Datacenter Technician Intern**
-Datacenter Break/Fix · Hardware · Network · Infrastructure, 2026
+Datacenter Break/Fix · Hardware · Network, 2026
 
 🪜 **Samsung SW·AI Academy(SSAFY)**
 Java Track, Present
