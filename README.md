@@ -82,6 +82,12 @@ GDSC & PNU LINC+ · 2022
 📜 **TOEIC Speaking · IH 140**
 2026
 
+📜 **International Driving Permit (IDP)**
+2020
+
+📜 **Korean History Proficiency Test (Level 2)**
+2026
+
 <br>
 
 
