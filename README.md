@@ -59,12 +59,6 @@ Cloud-based Backend Engineering, 2024
 
 <br>
 
-
-## 📊 GitHub Stats
-![GitHub Stats](https://ghstats.dev/api/card?username=TrixieL20&theme=light&border_radius=41)
-
-<br>
-
 ## 🏆 Awards & Certifications
 
 🏆 **Come and Play Hackathon · 1st Place**
