@@ -90,6 +90,7 @@ GDSC & PNU LINC+ · 2022
 
 📜 **Korean History Proficiency Test (Level 2)**
 2026
+
 <br>
 
 
