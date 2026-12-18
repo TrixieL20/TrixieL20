@@ -70,8 +70,17 @@ GDSC & PNU LINC+ · 2022
 📜 **Engineer Information Processing**
 2024
 
+📜 **Engineer Big Data Analysis**
+2026
+
 📜 **Network Manager Level 2**
 2025
+
+📜 **SQL Developer (SQLD)**
+2026
+
+📜 **Advanced Data Analytics Semi-Professional (ADsP)**
+2026
 
 📜 **TOEIC Speaking · IH 140**
 2026
@@ -81,7 +90,6 @@ GDSC & PNU LINC+ · 2022
 
 📜 **Korean History Proficiency Test (Level 2)**
 2026
-
 <br>
 
 
